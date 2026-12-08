@@ -1,0 +1,4 @@
+plan_id,plan_name,per_seat_price_usd,base_platform_fee_usd,gross_margin_pct
+PLN01,Starter,45.0,150.0,76.0
+PLN02,Growth,75.0,450.0,81.5
+PLN03,Enterprise,115.0,1200.0,86.0
